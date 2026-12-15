@@ -37,13 +37,13 @@ Mi objetivo es transformar ideas en soluciones digitales útiles, aprender const
 | Videojuegos | Combinar programación, creatividad y diseño. |
 | Productos digitales | Convertir ideas en soluciones que aporten valor. |
 
-### Mi forma de trabajar
+### Mi visión
 
-Aprender haciendo, comprender el código, documentar las decisiones y mejorar de forma constante. Utilizo la inteligencia artificial como herramienta de apoyo al aprendizaje y al desarrollo, sin sustituir la comprensión ni la revisión del código.
+Desarrollar tecnología con propósito, creando soluciones que aporten valor, resuelvan problemas reales y generen nuevas oportunidades. Mi filosofía se basa en la innovación, la curiosidad, la creatividad y la evolución constante.
 
 ### Proyectos
 
-Estoy construyendo mis primeros proyectos para este portfolio. Iré publicando aquí los que estén listos para compartir, junto con su documentación y aprendizajes.
+Un espacio donde las ideas se convierten en código y el código en posibilidades. Desde herramientas de productividad hasta aplicaciones, videojuegos y productos digitales, con el objetivo de construir soluciones que marquen la diferencia.
 
 ---
 
@@ -70,13 +70,13 @@ My goal is to turn ideas into useful digital solutions, learn by building and de
 | Game development | Combine programming, creativity and design. |
 | Digital products | Turn ideas into solutions that create value. |
 
-### How I work
+### My vision
 
-I believe in learning by doing, understanding the code, documenting decisions and improving continuously. I use AI to support learning and development, without replacing code comprehension or review.
+To develop technology with purpose, creating solutions that deliver value, solve real problems and generate new opportunities. My philosophy is based on innovation, curiosity, creativity and continuous evolution.
 
 ### Projects
 
-I'm building my first projects for this portfolio. I'll share them here when they're ready, together with their documentation and what I've learned.
+A space where ideas become code and code becomes possibilities. From productivity tools to applications, video games and digital products, with the goal of building solutions that make a difference.
 
 ---
 
