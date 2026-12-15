@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" alt="LamonthVardamir — Aprender, crear y evolucionar" width="100%">
+<img src="./Banner tecnológico de LamonthVardamir.png" alt="LamonthVardamir — Aprender, crear y evolucionar" width="100%">
 
 # Cinthia · LamonthVardamir
 
